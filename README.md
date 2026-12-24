@@ -17,6 +17,6 @@ Installers are on the [latest release](https://github.com/redevrx/mangax-desktop
 | Computer | File |
 |---|---|
 | Mac with Apple silicon (M1 or later) | `mangax-mac-<version>-arm64.dmg` |
-| Windows 10 / 11, 64-bit | `mangax-windows-<version>-x64.msi` (coming soon) |
+| Windows 10 / 11, 64-bit | `mangax-windows-<version>-x64.msi` |
 
 iPhone, iPad and Android: see [redevrx.com](https://redevrx.com/products/mangax).
