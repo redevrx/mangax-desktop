@@ -5,7 +5,7 @@
 Translates manga, manhwa, manhua and web novels on the page you are reading.
 For Chrome or Edge 116 and later, on Mac, Windows and Linux computers. On a phone or tablet, use the [MangaX app](https://redevrx.com/products/mangax).
 
-**[Download MangaX 0.6.5 (zip, 59 MB)](https://github.com/redevrx/mangax-desktop/releases/download/extension-v0.6.5/mangax-chrome-0.6.5.zip)**
+**[Download MangaX 0.6.6 (zip, 59 MB)](https://github.com/redevrx/mangax-desktop/releases/download/extension-v0.6.6/mangax-chrome-0.6.6.zip)**
 
 It is not in the Chrome Web Store, so you add it by hand once. It takes about two minutes. Download it only from this page.
 
@@ -48,7 +48,7 @@ Translating uses the tokens of your MangaX account. The menu shows how many are 
 
 The extension does not update itself. From 0.6.6 its menu tells you when a new version is out. Then:
 
-1. [Download the new version](https://github.com/redevrx/mangax-desktop/releases/download/extension-v0.6.5/mangax-chrome-0.6.5.zip) and unzip it.
+1. [Download the new version](https://github.com/redevrx/mangax-desktop/releases/download/extension-v0.6.6/mangax-chrome-0.6.6.zip) and unzip it.
 2. Delete what is inside your `MangaX` folder and put the new files there. Keep the same folder in the same place, so you stay signed in.
 3. On the extensions page, click the round arrow on the MangaX card.
 4. Reload the pages you had open.

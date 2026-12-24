@@ -5,7 +5,7 @@
 แปลมังงะ มันฮวา มันฮัว และนิยาย บนหน้าเว็บที่กำลังอ่าน
 ใช้ได้กับ Chrome หรือ Edge รุ่น 116 ขึ้นไป บนคอมพิวเตอร์ Mac, Windows และ Linux ถ้าใช้มือถือหรือแท็บเล็ต ให้ใช้[แอป MangaX](https://redevrx.com/products/mangax)
 
-**[ดาวน์โหลด MangaX 0.6.5 (zip, 59 MB)](https://github.com/redevrx/mangax-desktop/releases/download/extension-v0.6.5/mangax-chrome-0.6.5.zip)**
+**[ดาวน์โหลด MangaX 0.6.6 (zip, 59 MB)](https://github.com/redevrx/mangax-desktop/releases/download/extension-v0.6.6/mangax-chrome-0.6.6.zip)**
 
 ส่วนขยายนี้ไม่ได้อยู่ใน Chrome Web Store จึงต้องติดตั้งเองครั้งแรก ใช้เวลาราว 2 นาที และควรดาวน์โหลดจากหน้านี้เท่านั้น
 
@@ -48,7 +48,7 @@
 
 ส่วนขยายนี้ไม่อัปเดตเอง ตั้งแต่รุ่น 0.6.6 เมนูจะบอกเมื่อมีรุ่นใหม่ จากนั้น
 
-1. [ดาวน์โหลดรุ่นใหม่](https://github.com/redevrx/mangax-desktop/releases/download/extension-v0.6.5/mangax-chrome-0.6.5.zip) แล้วแตกไฟล์
+1. [ดาวน์โหลดรุ่นใหม่](https://github.com/redevrx/mangax-desktop/releases/download/extension-v0.6.6/mangax-chrome-0.6.6.zip) แล้วแตกไฟล์
 2. ลบไฟล์ข้างในโฟลเดอร์ `MangaX` เดิม แล้วใส่ไฟล์ใหม่ลงไปแทน ใช้โฟลเดอร์เดิมที่เดิม จะได้ไม่ต้องเข้าสู่ระบบใหม่
 3. ที่หน้าส่วนขยาย กดลูกศรวงกลมบนการ์ดของ MangaX
 4. โหลดหน้าเว็บที่เปิดค้างไว้ใหม่
