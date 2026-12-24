@@ -5,7 +5,7 @@
 แปลมังงะ มันฮวา มันฮัว และนิยาย บนหน้าเว็บที่กำลังอ่าน
 ใช้ได้กับ Chrome หรือ Edge รุ่น 116 ขึ้นไป บนคอมพิวเตอร์ Mac, Windows และ Linux ถ้าใช้มือถือหรือแท็บเล็ต ให้ใช้[แอป MangaX](https://redevrx.com/products/mangax)
 
-**[ดาวน์โหลด MangaX 0.0.0 (zip, 59 MB)](https://github.com/redevrx/mangax-desktop/releases/download/extension-v0.0.0/mangax-chrome-0.0.0.zip)**
+**[ดาวน์โหลด MangaX 0.6.5 (zip, 59 MB)](https://github.com/redevrx/mangax-desktop/releases/download/extension-v0.6.5/mangax-chrome-0.6.5.zip)**
 
 ส่วนขยายนี้ไม่ได้อยู่ใน Chrome Web Store จึงต้องติดตั้งเองครั้งแรก ใช้เวลาราว 2 นาที และควรดาวน์โหลดจากหน้านี้เท่านั้น
 

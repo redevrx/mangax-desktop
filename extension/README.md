@@ -5,7 +5,7 @@
 Translates manga, manhwa, manhua and web novels on the page you are reading.
 For Chrome or Edge 116 and later, on Mac, Windows and Linux computers. On a phone or tablet, use the [MangaX app](https://redevrx.com/products/mangax).
 
-**[Download MangaX 0.0.0 (zip, 59 MB)](https://github.com/redevrx/mangax-desktop/releases/download/extension-v0.0.0/mangax-chrome-0.0.0.zip)**
+**[Download MangaX 0.6.5 (zip, 59 MB)](https://github.com/redevrx/mangax-desktop/releases/download/extension-v0.6.5/mangax-chrome-0.6.5.zip)**
 
 It is not in the Chrome Web Store, so you add it by hand once. It takes about two minutes. Download it only from this page.
 
