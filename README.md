@@ -12,11 +12,11 @@ Official installers of MangaX AI for Mac and Windows, and the MangaX extension f
 
 ## Mac and Windows
 
-Installers are on the [Releases](https://github.com/redevrx/mangax-desktop/releases) page once a version is published:
+Installers are on the [latest release](https://github.com/redevrx/mangax-desktop/releases/latest):
 
 | Computer | File |
 |---|---|
 | Mac with Apple silicon (M1 or later) | `mangax-mac-<version>-arm64.dmg` |
-| Windows 10 / 11, 64-bit | `mangax-windows-<version>-x64.msi` |
+| Windows 10 / 11, 64-bit | `mangax-windows-<version>-x64.msi` (coming soon) |
 
 iPhone, iPad and Android: see [redevrx.com](https://redevrx.com/products/mangax).
