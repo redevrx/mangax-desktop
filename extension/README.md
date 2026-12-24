@@ -46,9 +46,9 @@ Translating uses the tokens of your MangaX account. The menu shows how many are 
 
 ## Update
 
-The extension does not update itself. When a new version is here:
+The extension does not update itself. From 0.6.6 its menu tells you when a new version is out. Then:
 
-1. Download and unzip it.
+1. [Download the new version](https://github.com/redevrx/mangax-desktop/releases/download/extension-v0.6.5/mangax-chrome-0.6.5.zip) and unzip it.
 2. Delete what is inside your `MangaX` folder and put the new files there. Keep the same folder in the same place, so you stay signed in.
 3. On the extensions page, click the round arrow on the MangaX card.
 4. Reload the pages you had open.
@@ -69,4 +69,4 @@ Click **Remove** on the MangaX card, then delete the folder.
 
 ## Privacy
 
-Pictures are read on your computer. The text found in them is sent to MangaX to be translated. In Novel mode, the text around where you are reading is sent. See the [privacy policy](https://redevrx.com/privacy).
+Pictures are read on your computer. The text found in them is sent to MangaX to be translated. In Novel mode, the text around where you are reading is sent. Once a day, when you open the menu, it asks GitHub whether a newer version is out; nothing about you or your pages is sent. See the [privacy policy](https://redevrx.com/privacy).
